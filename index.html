@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07152c">
+  <meta name="description" content="Una sorpresa navideña preparada con mucho amor para Isa.">
+  <title>Una sorpresa para Isa · IsaFlowers 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"><div class="snow" id="snow"></div><div class="glows"></div></div>
+  <audio id="openingSound" src="audio/nivelado/campanitas.mp3" preload="auto"></audio>
+  <audio id="pianoMusic" src="audio/nivelado/piano-navideno.mp3" preload="auto" loop></audio>
+  <main>
+    <section class="gift-screen screen active" id="giftScreen" aria-labelledby="giftTitle">
+      <div class="eyebrow">✦ · UNA NAVIDAD PARA RECORDAR · ✦</div>
+      <h1 id="giftTitle">Tenemos una sorpresa<br class="mobile-break"> muy especial para ti<span class="gold-dot">…</span></h1>
+      <button class="gift-button" id="openGift" aria-label="Abrir el regalo de Navidad">
+        <span class="halo"></span>
+        <span class="gift-scene">
+          <span class="gift-base"><span class="box-front"></span><span class="box-side"></span><span class="box-band"></span><span class="box-glint"></span></span>
+          <span class="gift-lid"><span class="lid-top"></span><span class="lid-front"></span><span class="lid-side"></span><span class="lid-band"></span></span>
+          <span class="bow"><i class="loop loop-left"></i><i class="loop loop-right"></i><i class="knot"></i><i class="tail tail-left"></i><i class="tail tail-right"></i></span>
+          <span class="gift-light"></span>
+        </span>
+        <span class="gift-spark spark-a">✧</span><span class="gift-spark spark-b">✦</span><span class="gift-spark spark-c">✧</span>
+      </button>
+      <p class="open-hint">Pulsa el regalo para abrir tu sorpresa <span>♡</span></p>
+      <div class="made-with">CON TODO NUESTRO CARIÑO</div>
+    </section>
+
+    <section class="letter-screen screen" id="letterScreen" aria-labelledby="letterHeading" aria-hidden="true">
+      <div class="letter-wrap">
+        <div class="letter-card">
+          <div class="letter-ornament">✦ &nbsp; ✧ &nbsp; ✦</div>
+          <div class="letter-kicker">PARA ALGUIEN MUY ESPECIAL</div>
+          <h2 id="letterHeading">Querida Isa<span class="gold-dot">,</span></h2>
+          <div class="letter-copy" id="letterCopy" aria-live="polite"></div>
+          <div class="letter-signoff" id="letterSignoff"> <span>IsaFlowers ♡</span></div>
+          <div class="letter-foot">✧ &nbsp; FELIZ NAVIDAD &nbsp; ✧</div>
+        </div>
+        <button class="continue-button" id="toVideos">Abrir sorpresa <span>↓</span></button>
+      </div>
+    </section>
+
+    <section class="video-screen screen" id="videoScreen" aria-labelledby="videoHeading" aria-hidden="true">
+      <div class="video-wrap">
+        <div class="eyebrow">CON CARIÑO, DE PARTE DE TUS FANS</div>
+        <h2 id="videoHeading">Un regalo hecho <em>para ti</em></h2>
+               <div class="video-card" id="videoCard">
+          <div class="video-frame">
+            <video id="memoryVideo" playsinline preload="metadata" controls aria-label="Video enviado por un fan"></video>
+            <div class="video-placeholder" id="videoPlaceholder"><span class="placeholder-icon">✧</span><strong>Un mensaje para ti</strong><small>Agrega los videos de tus fans en la carpeta <code>videos</code></small></div>
+            <div class="video-number" id="videoNumber">01 <span>/ 03</span></div>
+          </div>
+          <div class="video-meta"><div><div class="video-chapter" id="videoChapter">UN MENSAJE ESPECIAL</div><h3 id="videoTitle">Con cariño para Isa</h3><p class="fan-attribution" id="fanAttribution"></p></div><div class="video-progress" id="videoProgress"></div></div>
+          <div class="fan-location" id="fanLocation" hidden>
+            <span class="location-pin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+            <div class="location-details"><span class="location-label">DESDE</span><span class="location-city" id="fanCity"></span></div>
+            <span class="location-country" id="fanCountry"></span>
+            <span class="location-birth" id="fanBirth" hidden></span>
+          </div>
+          <p class="video-status" id="videoStatus" aria-live="polite">Pulsa reproducir cuando quieras comenzar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-screen screen" id="finalScreen" aria-labelledby="finalHeading" aria-hidden="true">
+      <div class="final-content">
+        <div class="final-stars">✧ &nbsp; ✦ &nbsp; ✧</div>
+        <div class="eyebrow">UN ABRAZO QUE CRUZA CUALQUIER DISTANCIA</div>
+        <h2 id="finalHeading">Siempre hay un pedacito<br>de nosotros <em>contigo</em><span class="gold-dot">.</span></h2>
+        <div class="final-divider" aria-hidden="true">✦ &nbsp; ────────────────── &nbsp; ✦</div>
+        <div class="final-heart">♡</div>
+        <div class="signature">IsaFlowers <span>2026</span></div>
+        <button class="replay-button" id="replay">Volver a abrir tu regalo <span>↺</span></button>
+      </div>
+    </section>
+  </main>
+  <div class="music-note" aria-hidden="true">✦</div>
+  <script src="script.js"></script>
+</body>
+</html>
